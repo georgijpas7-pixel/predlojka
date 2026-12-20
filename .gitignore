@@ -1,0 +1,5 @@
+.env
+Ключ от ТГ бота.txt
+*.db
+__pycache__/
+.venv/
